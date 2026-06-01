@@ -1,0 +1,17 @@
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\OrangeHRM\bin\Debug\net10.0\OrangeHRM_POM.deps.json
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\OrangeHRM\bin\Debug\net10.0\OrangeHRM_POM.dll
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\OrangeHRM\bin\Debug\net10.0\OrangeHRM_POM.pdb
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\OrangeHRM\obj\Debug\net10.0\OrangeHRM_POM.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\OrangeHRM\obj\Debug\net10.0\OrangeHRM_POM.AssemblyInfoInputs.cache
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\OrangeHRM\obj\Debug\net10.0\OrangeHRM_POM.AssemblyInfo.cs
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\OrangeHRM\obj\Debug\net10.0\OrangeHRM_POM.csproj.CoreCompileInputs.cache
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\OrangeHRM\obj\Debug\net10.0\OrangeHRM_POM.sourcelink.json
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\OrangeHRM\obj\Debug\net10.0\OrangeHRM_POM.dll
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\OrangeHRM\obj\Debug\net10.0\refint\OrangeHRM_POM.dll
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\OrangeHRM\obj\Debug\net10.0\OrangeHRM_POM.pdb
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\OrangeHRM\obj\Debug\net10.0\ref\OrangeHRM_POM.dll
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\OrangeHRM\obj\Debug\net10.0\OrangeHRM_POM.csproj.AssemblyReference.cache
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\OrangeHRM\bin\Debug\net10.0\Configurations\appsettings.json
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\OrangeHRM\bin\Debug\net10.0\Utlities.dll
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\OrangeHRM\bin\Debug\net10.0\Utlities.pdb
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\OrangeHRM\obj\Debug\net10.0\OrangeHR.E7859CA6.Up2Date

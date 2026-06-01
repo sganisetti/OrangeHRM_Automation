@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "dgSpecHash": "78cfnYr+3GU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\SairamGanisetti\\source\\repos\\OrangeHRM\\OrangeHRM\\OrangeHRM_POM.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\dotnetseleniumextras.waithelpers\\3.11.0\\dotnetseleniumextras.waithelpers.3.11.0.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\microsoft.extensions.configuration\\10.0.8\\microsoft.extensions.configuration.10.0.8.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\10.0.8\\microsoft.extensions.configuration.abstractions.10.0.8.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\microsoft.extensions.configuration.fileextensions\\10.0.8\\microsoft.extensions.configuration.fileextensions.10.0.8.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\microsoft.extensions.configuration.json\\10.0.8\\microsoft.extensions.configuration.json.10.0.8.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\microsoft.extensions.fileproviders.abstractions\\10.0.8\\microsoft.extensions.fileproviders.abstractions.10.0.8.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\microsoft.extensions.fileproviders.physical\\10.0.8\\microsoft.extensions.fileproviders.physical.10.0.8.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\microsoft.extensions.filesystemglobbing\\10.0.8\\microsoft.extensions.filesystemglobbing.10.0.8.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.8\\microsoft.extensions.primitives.10.0.8.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\selenium.support\\4.44.0\\selenium.support.4.44.0.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\selenium.webdriver\\4.44.0\\selenium.webdriver.4.44.0.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\selenium.webdriver.chromedriver\\148.0.7778.17800\\selenium.webdriver.chromedriver.148.0.7778.17800.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\selenium.webdriver.msedgedriver\\148.0.3967.54\\selenium.webdriver.msedgedriver.148.0.3967.54.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,14 @@
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\Utlities\bin\Debug\net10.0\Utlities.deps.json
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\Utlities\bin\Debug\net10.0\Utlities.dll
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\Utlities\bin\Debug\net10.0\Utlities.pdb
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\Utlities\obj\Debug\net10.0\Utlities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\Utlities\obj\Debug\net10.0\Utlities.AssemblyInfoInputs.cache
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\Utlities\obj\Debug\net10.0\Utlities.AssemblyInfo.cs
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\Utlities\obj\Debug\net10.0\Utlities.csproj.CoreCompileInputs.cache
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\Utlities\obj\Debug\net10.0\Utlities.sourcelink.json
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\Utlities\obj\Debug\net10.0\Utlities.dll
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\Utlities\obj\Debug\net10.0\refint\Utlities.dll
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\Utlities\obj\Debug\net10.0\Utlities.pdb
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\Utlities\obj\Debug\net10.0\ref\Utlities.dll
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\Utlities\obj\Debug\net10.0\Utlities.csproj.AssemblyReference.cache
+C:\Users\SairamGanisetti\source\repos\OrangeHRM\Utlities\bin\Debug\net10.0\Configurations\appsettings.json

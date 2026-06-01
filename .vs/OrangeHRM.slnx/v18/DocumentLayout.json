@@ -1,0 +1,211 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SairamGanisetti\\source\\repos\\OrangeHRM\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CC7F8635-89CA-41ED-AE0A-99B4BE41F9EB}|TestLayer\\TestLayer.csproj|c:\\users\\sairamganisetti\\source\\repos\\orangehrm\\testlayer\\scenarios\\hrmnavigations.feature||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{CC7F8635-89CA-41ED-AE0A-99B4BE41F9EB}|TestLayer\\TestLayer.csproj|solutionrelative:testlayer\\scenarios\\hrmnavigations.feature||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC7F8635-89CA-41ED-AE0A-99B4BE41F9EB}|TestLayer\\TestLayer.csproj|c:\\users\\sairamganisetti\\source\\repos\\orangehrm\\testlayer\\hooks\\hooks1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC7F8635-89CA-41ED-AE0A-99B4BE41F9EB}|TestLayer\\TestLayer.csproj|solutionrelative:testlayer\\hooks\\hooks1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC7F8635-89CA-41ED-AE0A-99B4BE41F9EB}|TestLayer\\TestLayer.csproj|c:\\users\\sairamganisetti\\source\\repos\\orangehrm\\testlayer\\stepdefinations\\hrmnavigationsstepdefinitions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC7F8635-89CA-41ED-AE0A-99B4BE41F9EB}|TestLayer\\TestLayer.csproj|solutionrelative:testlayer\\stepdefinations\\hrmnavigationsstepdefinitions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{624BBAFB-5A31-43B8-8D76-8DA367593F1D}|Utlities\\Utlities.csproj|c:\\users\\sairamganisetti\\source\\repos\\orangehrm\\utlities\\helpers\\basepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{624BBAFB-5A31-43B8-8D76-8DA367593F1D}|Utlities\\Utlities.csproj|solutionrelative:utlities\\helpers\\basepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{624BBAFB-5A31-43B8-8D76-8DA367593F1D}|Utlities\\Utlities.csproj|c:\\users\\sairamganisetti\\source\\repos\\orangehrm\\utlities\\configurations\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{624BBAFB-5A31-43B8-8D76-8DA367593F1D}|Utlities\\Utlities.csproj|solutionrelative:utlities\\configurations\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D28917-EA09-AB44-A72A-0CFE4A071770}|OrangeHRM\\OrangeHRM_POM.csproj|c:\\users\\sairamganisetti\\source\\repos\\orangehrm\\orangehrm\\pageobjects\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D28917-EA09-AB44-A72A-0CFE4A071770}|OrangeHRM\\OrangeHRM_POM.csproj|solutionrelative:orangehrm\\pageobjects\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{624BBAFB-5A31-43B8-8D76-8DA367593F1D}|Utlities\\Utlities.csproj|c:\\users\\sairamganisetti\\source\\repos\\orangehrm\\utlities\\configurations\\configurationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{624BBAFB-5A31-43B8-8D76-8DA367593F1D}|Utlities\\Utlities.csproj|solutionrelative:utlities\\configurations\\configurationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{624BBAFB-5A31-43B8-8D76-8DA367593F1D}|Utlities\\Utlities.csproj|c:\\users\\sairamganisetti\\source\\repos\\orangehrm\\utlities\\drivers\\driverfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{624BBAFB-5A31-43B8-8D76-8DA367593F1D}|Utlities\\Utlities.csproj|solutionrelative:utlities\\drivers\\driverfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{624BBAFB-5A31-43B8-8D76-8DA367593F1D}|Utlities\\Utlities.csproj|c:\\users\\sairamganisetti\\source\\repos\\orangehrm\\utlities\\drivers\\ibrowser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{624BBAFB-5A31-43B8-8D76-8DA367593F1D}|Utlities\\Utlities.csproj|solutionrelative:utlities\\drivers\\ibrowser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{624BBAFB-5A31-43B8-8D76-8DA367593F1D}|Utlities\\Utlities.csproj|c:\\users\\sairamganisetti\\source\\repos\\orangehrm\\utlities\\drivers\\edgebrowser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{624BBAFB-5A31-43B8-8D76-8DA367593F1D}|Utlities\\Utlities.csproj|solutionrelative:utlities\\drivers\\edgebrowser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{624BBAFB-5A31-43B8-8D76-8DA367593F1D}|Utlities\\Utlities.csproj|c:\\users\\sairamganisetti\\source\\repos\\orangehrm\\utlities\\drivers\\chromebrowser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{624BBAFB-5A31-43B8-8D76-8DA367593F1D}|Utlities\\Utlities.csproj|solutionrelative:utlities\\drivers\\chromebrowser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Hooks1.cs",
+              "DocumentMoniker": "C:\\Users\\SairamGanisetti\\source\\repos\\OrangeHRM\\TestLayer\\Hooks\\Hooks1.cs",
+              "RelativeDocumentMoniker": "TestLayer\\Hooks\\Hooks1.cs",
+              "ToolTip": "C:\\Users\\SairamGanisetti\\source\\repos\\OrangeHRM\\TestLayer\\Hooks\\Hooks1.cs",
+              "RelativeToolTip": "TestLayer\\Hooks\\Hooks1.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T20:32:51.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ConfigurationManager.cs",
+              "DocumentMoniker": "C:\\Users\\SairamGanisetti\\source\\repos\\OrangeHRM\\Utlities\\Configurations\\ConfigurationManager.cs",
+              "RelativeDocumentMoniker": "Utlities\\Configurations\\ConfigurationManager.cs",
+              "ToolTip": "C:\\Users\\SairamGanisetti\\source\\repos\\OrangeHRM\\Utlities\\Configurations\\ConfigurationManager.cs",
+              "RelativeToolTip": "Utlities\\Configurations\\ConfigurationManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T20:27:53.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\SairamGanisetti\\source\\repos\\OrangeHRM\\Utlities\\Configurations\\appsettings.json",
+              "RelativeDocumentMoniker": "Utlities\\Configurations\\appsettings.json",
+              "ToolTip": "C:\\Users\\SairamGanisetti\\source\\repos\\OrangeHRM\\Utlities\\Configurations\\appsettings.json",
+              "RelativeToolTip": "Utlities\\Configurations\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-29T20:13:21.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HRMNavigationsStepDefinitions.cs",
+              "DocumentMoniker": "C:\\Users\\SairamGanisetti\\source\\repos\\OrangeHRM\\TestLayer\\StepDefinations\\HRMNavigationsStepDefinitions.cs",
+              "RelativeDocumentMoniker": "TestLayer\\StepDefinations\\HRMNavigationsStepDefinitions.cs",
+              "ToolTip": "C:\\Users\\SairamGanisetti\\source\\repos\\OrangeHRM\\TestLayer\\StepDefinations\\HRMNavigationsStepDefinitions.cs",
+              "RelativeToolTip": "TestLayer\\StepDefinations\\HRMNavigationsStepDefinitions.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T09:28:44.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\SairamGanisetti\\source\\repos\\OrangeHRM\\OrangeHRM\\PageObjects\\Login.cs",
+              "RelativeDocumentMoniker": "OrangeHRM\\PageObjects\\Login.cs",
+              "ToolTip": "C:\\Users\\SairamGanisetti\\source\\repos\\OrangeHRM\\OrangeHRM\\PageObjects\\Login.cs",
+              "RelativeToolTip": "OrangeHRM\\PageObjects\\Login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T09:36:43.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BasePage.cs",
+              "DocumentMoniker": "C:\\Users\\SairamGanisetti\\source\\repos\\OrangeHRM\\Utlities\\helpers\\BasePage.cs",
+              "RelativeDocumentMoniker": "Utlities\\helpers\\BasePage.cs",
+              "ToolTip": "C:\\Users\\SairamGanisetti\\source\\repos\\OrangeHRM\\Utlities\\helpers\\BasePage.cs",
+              "RelativeToolTip": "Utlities\\helpers\\BasePage.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T09:49:45.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HRMNavigations.feature",
+              "DocumentMoniker": "C:\\Users\\SairamGanisetti\\source\\repos\\OrangeHRM\\TestLayer\\Scenarios\\HRMNavigations.feature",
+              "RelativeDocumentMoniker": "TestLayer\\Scenarios\\HRMNavigations.feature",
+              "ToolTip": "C:\\Users\\SairamGanisetti\\source\\repos\\OrangeHRM\\TestLayer\\Scenarios\\HRMNavigations.feature",
+              "RelativeToolTip": "TestLayer\\Scenarios\\HRMNavigations.feature",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPtSURBVDhPdZTLb1RVHMc/59x75965M3Q6M31RYaBprVAgGDFUEQiIgroBV0JcmLjwsZIYXbnWP8CNe6NREiWEkJBAIo9EUwpINaANIW3pAzptmemUuXfmPo8LZvpK/K5Ozvn9Pud7zu\u002BXn\u002BD/9FU2yc7ERqAAdAAxMItiirt\u002BkW/K9fUpKKXEmo23gS9kiuHMfjr0Y9hydwNmNiLqKB5Ti\u002B8wEV7gu8ptFuLaaoS2vHrFlByze\u002Bg1j6OZH6DLAwLxghRyo0LlQeQ0obUJIbqUQYGs7KNV\u002BuxIlLBklelwHfBNu4s99hEqxococTCl27mBln6jJ71FVAOXjXYnu1sHhKWZiQWvlEOKXgpGmj7jMUtxkRHfWwG2ScFL5kEKxingiERqXVYHJwsnONy5j0l3hsH8Ht4rHEcpuFX\u002BC0ACW4EKs\u002BE0E\u002BEjHIUE4NOMzaB1CDgskKJFTxOoEEtLssUusCszwL62l9mgpwnVs6c1ZABH2W/t57MMADoAphhAFz2WtNLPb\u002BgRn2/7hBl3lofONL/P3\u002BBhbYYJd5JYKcaqD5uwZkE3gehDkAeePHMIvUB7RKQFKkAg6E52Ug4qDJfvMFad4GZphKEnt5lyZ5rAppIoOojZROMfAHKAHcQh816J4YU/KdbnqYYO1dDBCV3K/iJB7NNm5uhL99CWyKOJ5ZqmgLbVQAAEAhAEKmQxqOAEDrGKkQgkkqzZymvtezm15V0OtA9ia8lmqmx\u002BXxM4Bzi2nmRHpp/T/R/xRudBtqYLZPQMGaOFvJnFEhabk92803WE0/0fkzOzTWANKLPcNq8nJTltj1Jqey3yRLE\u002Bx7W5ITbbz3Go/VUSusne/IscaB/kaehw4dElhksj3K2M4sd\u002BCGqIcnyW32rOM4fXapOMB/\u002BEKpye8xY4P3OJ4dIdbD3JQGs/hjRIaSl2ZbYjkVyZ\u002B4PLs1dxQhdgmrHgAddqpRWHY6FHQbfoNfIK1VOP60ZCGqI72YUbu1yfG6ISLJHWU4y7k9yt/Es9ritQIair3PQv8qtzn1W9BO\u002BnWzhqv4UhvkSwA0hY0hKalMIJXQSShJYgVhFBHKjG9Cnix19zqfYLP1bnVxwCTIYBTjzLLvNeo0lbIxXZQRw2CqeIVUSkIhqwCvAtZ6oXuVybwVNqLdBTisWoTjleYJs5jsaDRuUMoH05DjzgPr76gTPVs9yoj1OK/ebhChDAUYpi6KGLKcaDCSRLZLUssBNwgSlgiCfRea7XznLZfUBJeasRa4E07v/bV4z4VTr0OtsS6cZUGQV1hXL8M7f8c3z/9BEe0fr0tRN7vU5uyHAitRnoBkYRUZFzrsdPzvrIZf0HlF2bQabSBKQAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-05-25T09:23:23.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DriverFactory.cs",
+              "DocumentMoniker": "C:\\Users\\SairamGanisetti\\source\\repos\\OrangeHRM\\Utlities\\Drivers\\DriverFactory.cs",
+              "RelativeDocumentMoniker": "Utlities\\Drivers\\DriverFactory.cs",
+              "ToolTip": "C:\\Users\\SairamGanisetti\\source\\repos\\OrangeHRM\\Utlities\\Drivers\\DriverFactory.cs",
+              "RelativeToolTip": "Utlities\\Drivers\\DriverFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T19:55:17.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IBrowser.cs",
+              "DocumentMoniker": "C:\\Users\\SairamGanisetti\\source\\repos\\OrangeHRM\\Utlities\\Drivers\\IBrowser.cs",
+              "RelativeDocumentMoniker": "Utlities\\Drivers\\IBrowser.cs",
+              "ToolTip": "C:\\Users\\SairamGanisetti\\source\\repos\\OrangeHRM\\Utlities\\Drivers\\IBrowser.cs",
+              "RelativeToolTip": "Utlities\\Drivers\\IBrowser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T19:45:04.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EdgeBrowser.cs",
+              "DocumentMoniker": "C:\\Users\\SairamGanisetti\\source\\repos\\OrangeHRM\\Utlities\\Drivers\\EdgeBrowser.cs",
+              "RelativeDocumentMoniker": "Utlities\\Drivers\\EdgeBrowser.cs",
+              "ToolTip": "C:\\Users\\SairamGanisetti\\source\\repos\\OrangeHRM\\Utlities\\Drivers\\EdgeBrowser.cs",
+              "RelativeToolTip": "Utlities\\Drivers\\EdgeBrowser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T19:52:39.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ChromeBrowser.cs",
+              "DocumentMoniker": "C:\\Users\\SairamGanisetti\\source\\repos\\OrangeHRM\\Utlities\\Drivers\\ChromeBrowser.cs",
+              "RelativeDocumentMoniker": "Utlities\\Drivers\\ChromeBrowser.cs",
+              "ToolTip": "C:\\Users\\SairamGanisetti\\source\\repos\\OrangeHRM\\Utlities\\Drivers\\ChromeBrowser.cs",
+              "RelativeToolTip": "Utlities\\Drivers\\ChromeBrowser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T19:50:53.09Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="OrangeHRM/OrangeHRM_POM.csproj" />
+  <Project Path="TestLayer/TestLayer.csproj" Id="cc7f8635-89ca-41ed-ae0a-99b4be41f9eb" />
+  <Project Path="Utlities/Utlities.csproj" Id="624bbafb-5a31-43b8-8d76-8da367593f1d" />
+</Solution>
